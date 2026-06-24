@@ -50,7 +50,7 @@ PodBrief 是一个中文播客内容提取与分析系统。它支持小宇宙�
 ### 安装依赖
 
 ```bash
-git clone https://github.com/DDDIABLE/podbrief.git
+git clone https://github.com/aiolosking/podbrief.git
 cd podbrief
 pnpm install
 ```
